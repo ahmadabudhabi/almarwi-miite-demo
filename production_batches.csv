@@ -1,0 +1,4 @@
+﻿batch_id,input_kg,samadi_liters,PH,temperature,quality_score,status
+B-001,80,84,6.8,39,92,Approved
+B-002,60,61,7.1,41,88,Approved
+B-003,100,106,6.5,44,95,Approved

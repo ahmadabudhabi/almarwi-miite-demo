@@ -1,0 +1,5 @@
+﻿unit_id,location,fill_level,temperature,status
+H-001,Abu Dhabi Farm,82,42,Collection Recommended
+H-002,Restaurant Zone,55,38,Normal
+H-003,School Canteen,92,47,Urgent Collection
+H-004,Farm Partner,34,36,Normal
